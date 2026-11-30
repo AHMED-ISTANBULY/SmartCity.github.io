@@ -1,0 +1,486 @@
+/* ==========================================================
+   SmartCity Hub - Main Stylesheet (style.css)
+   SE 310 Final Project - Ahmed Istanbuly (XA0397)
+   One external stylesheet shared by every page.
+
+   Colour scheme:
+     Navy   #0b2545  (header, footer, headings)
+     Teal   #13a89e  (accents, links, buttons)
+     Amber  #f4a259  (highlights)
+     Light  #f5f7fa  (page background)
+     Text   #1f2933  (body text)
+   ========================================================== */
+
+/* ---------- 1. Reset and base styles ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1f2933;
+  background-color: #f5f7fa;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---------- 2. Typography ---------- */
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #0b2545;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2.4em;
+  margin-bottom: 0.4em;
+}
+
+h2 {
+  font-size: 1.7em;
+  margin-bottom: 0.6em;
+  padding-bottom: 0.25em;
+  border-bottom: 3px solid #13a89e;
+  display: inline-block;
+}
+
+h3 {
+  font-size: 1.25em;
+  margin: 0.8em 0 0.4em;
+  color: #13a89e;
+}
+
+p {
+  margin-bottom: 1em;
+}
+
+a {
+  color: #0f7f78;
+  font-weight: 600;
+}
+
+a:hover,
+a:focus {
+  color: #0b2545;
+}
+
+/* Text formatting helpers (colours and sizes) */
+.text-teal {
+  color: #0f7f78;
+}
+
+.text-amber {
+  color: #b45f12;
+}
+
+.text-large {
+  font-size: 1.25em;
+}
+
+.text-small {
+  font-size: 0.85em;
+}
+
+.highlight {
+  background-color: #fde8d3;
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
+u {
+  text-decoration-color: #13a89e;
+}
+
+/* ---------- 3. Header and navigation ---------- */
+.site-header {
+  background-color: #0b2545;
+  color: #ffffff;
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 44px;
+  height: 44px;
+}
+
+.brand-name {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5em;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.brand-name span {
+  color: #13a89e;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.main-nav a {
+  display: block;
+  padding: 8px 16px;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 20px;
+  border: 2px solid transparent;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+  border-color: #13a89e;
+  color: #ffffff;
+}
+
+/* Highlights the link of the page the visitor is on */
+.main-nav a.active {
+  background-color: #13a89e;
+  color: #ffffff;
+}
+
+/* ---------- 4. Main layout ---------- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 5% 48px;
+}
+
+.content-section {
+  background-color: #ffffff;
+  border: 1px solid #dde3ea;
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 6px rgba(11, 37, 69, 0.06);
+}
+
+.page-intro {
+  text-align: center;
+  padding: 16px 0 24px;
+}
+
+.page-intro p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #52606d;
+}
+
+/* ---------- 5. Hero (home page) ---------- */
+.hero {
+  background-color: #0b2545;
+  color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+
+.hero img {
+  width: 100%;
+}
+
+.hero-text {
+  padding: 24px 32px 32px;
+}
+
+.hero-text h1 {
+  color: #ffffff;
+}
+
+.hero-text p {
+  color: #d9e2ec;
+}
+
+.button {
+  display: inline-block;
+  background-color: #13a89e;
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 24px;
+  text-decoration: none;
+  border: none;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover,
+.button:focus {
+  background-color: #0f7f78;
+  color: #ffffff;
+}
+
+.button-secondary {
+  background-color: #e4e7eb;
+  color: #1f2933;
+}
+
+.button-secondary:hover,
+.button-secondary:focus {
+  background-color: #cbd2d9;
+  color: #1f2933;
+}
+
+/* ---------- 6. Lists ---------- */
+.content-section ul,
+.content-section ol {
+  margin: 0 0 1em 1.5em;
+}
+
+.content-section li {
+  margin-bottom: 0.5em;
+}
+
+.steps-list li {
+  padding-left: 4px;
+}
+
+/* ---------- 7. Cards (grid of boxes) ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #f5f7fa;
+  border: 1px solid #dde3ea;
+  border-top: 4px solid #13a89e;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.card img {
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+/* ---------- 8. Media (video and audio) ---------- */
+.media-box {
+  background-color: #0b2545;
+  padding: 16px;
+  border-radius: 10px;
+  margin: 12px 0;
+}
+
+.media-box video {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.media-box audio {
+  width: 100%;
+  display: block;
+}
+
+.media-caption {
+  color: #52606d;
+  font-style: italic;
+}
+
+/* ---------- 9. Table ---------- */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 0.95em;
+}
+
+caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 700;
+  color: #0b2545;
+  padding-bottom: 8px;
+}
+
+th,
+td {
+  padding: 12px 14px;
+  border: 1px solid #dde3ea;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background-color: #0b2545;
+  color: #ffffff;
+}
+
+tbody th {
+  background-color: #e6f6f5;
+  color: #0b2545;
+}
+
+tbody tr:nth-child(even) td {
+  background-color: #f5f7fa;
+}
+
+tbody tr:hover td {
+  background-color: #fdf1e5;
+}
+
+/* ---------- 10. Form ---------- */
+.contact-form {
+  max-width: 640px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #0b2545;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 1em;
+  color: #1f2933;
+  background-color: #ffffff;
+  border: 2px solid #cbd2d9;
+  border-radius: 8px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #13a89e;
+  box-shadow: 0 0 0 3px rgba(19, 168, 158, 0.2);
+}
+
+.form-group textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.checkbox-group input {
+  width: 18px;
+  height: 18px;
+}
+
+.required {
+  color: #c0392b;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ---------- 11. Footer ---------- */
+.site-footer {
+  background-color: #0b2545;
+  color: #d9e2ec;
+  text-align: center;
+  padding: 24px 5%;
+  font-size: 0.9em;
+}
+
+.site-footer p {
+  margin-bottom: 0.4em;
+}
+
+.site-footer a {
+  color: #7fe3da;
+}
+
+/* ---------- 12. Responsive design (tablets and phones) ---------- */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.9em;
+  }
+
+  h2 {
+    font-size: 1.4em;
+  }
+
+  .site-header {
+    position: static;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .main-nav ul {
+    justify-content: center;
+  }
+
+  .content-section {
+    padding: 20px 18px;
+  }
+
+  .hero-text {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 15px;
+  }
+
+  .main-nav a {
+    padding: 6px 12px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+  }
+}

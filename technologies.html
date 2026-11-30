@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!--
+  SmartCity Hub - Technologies page (technologies.html)
+  SE 310 Final Project - Ahmed Istanbuly (XA0397)
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Viewport tag: makes the site scale correctly on mobile screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The key technologies behind smart cities: smart transport, clean energy and connected living.">
+  <title>SmartCity Hub | Technologies</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <!-- One external stylesheet shared by every page -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header with logo and navigation bar (same on every page) ===== -->
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="SmartCity Hub logo" width="44" height="44">
+      <span class="brand-name">SmartCity <span>Hub</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="technologies.html" class="active" aria-current="page">Technologies</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Main content ===== -->
+  <main>
+
+    <!-- Page title and introduction -->
+    <section class="page-intro">
+      <h1>Smart City Technologies</h1>
+      <p>The building blocks that make a city <strong>smart</strong>: connected transport, clean energy and homes that talk to the city.</p>
+    </section>
+
+    <!-- Section: three technology cards with images -->
+    <section class="content-section">
+      <h2>Three Pillars of a Smart City</h2>
+      <div class="card-grid">
+
+        <!-- Card 1: transport -->
+        <article class="card">
+          <img src="images/smart-transport.png" alt="Illustration of a teal electric bus on a road next to a traffic light showing green" width="600" height="400">
+          <h3>Smart Transport</h3>
+          <p>Connected traffic lights adjust their timing to real traffic. <em>Electric buses</em> share their location so riders know exactly when the next bus arrives.</p>
+        </article>
+
+        <!-- Card 2: energy -->
+        <article class="card">
+          <img src="images/smart-energy.png" alt="Illustration of solar panels and a wind turbine under a bright sun" width="600" height="400">
+          <h3>Clean Energy</h3>
+          <p>Solar panels and wind turbines feed a <strong>smart grid</strong> that balances supply and demand, so less energy is wasted.</p>
+        </article>
+
+        <!-- Card 3: living -->
+        <article class="card">
+          <img src="images/smart-living.png" alt="Illustration of a house with lit windows and a wireless signal symbol above the roof" width="600" height="400">
+          <h3>Connected Living</h3>
+          <p>Smart meters, thermostats and leak sensors help families <u>save water and electricity</u> and keep their homes safe.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Section: how the technology works together -->
+    <section class="content-section">
+      <h2>How It All Works Together</h2>
+      <h3>1. Sense</h3>
+      <p>Thousands of <span class="text-teal">Internet of Things (IoT)</span> sensors measure traffic, air quality, noise, energy and water use.</p>
+      <h3>2. Connect</h3>
+      <p>The data travels over <strong>5G</strong>, fibre and Wi-Fi networks to a central city platform.</p>
+      <h3>3. Decide</h3>
+      <p>Software and <em>artificial intelligence</em> analyse the data and suggest actions, for example sending a repair team before a water pipe bursts.</p>
+    </section>
+
+    <!-- Section: audio played with the HTML5 audio tag -->
+    <section class="content-section">
+      <h2>Listen: Sounds of a Smart City</h2>
+      <p>Close your eyes and imagine a calm, quiet city with electric traffic. This short audio clip was created for this website.</p>
+      <div class="media-box">
+        <audio controls preload="metadata">
+          <source src="media/city-ambience.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+      <p class="media-caption">Audio: "Calm City Ambience" (20 seconds, MP3).</p>
+    </section>
+
+    <!-- Section: challenges (unordered list) -->
+    <section class="content-section">
+      <h2>Challenges to Consider</h2>
+      <p>Smart cities also bring <span class="text-amber">important challenges</span> that planners must solve:</p>
+      <ul class="feature-list">
+        <li><strong>Privacy:</strong> residents must trust that their personal data is protected.</li>
+        <li><strong>Cybersecurity:</strong> connected systems must be defended against attacks.</li>
+        <li><strong>Cost:</strong> networks and sensors need large investments and maintenance.</li>
+        <li><strong>Digital divide:</strong> services must stay easy to use for everyone, including older people.</li>
+      </ul>
+      <p>Have an opinion on these challenges? <a href="contact.html">Tell us on the Contact page</a>.</p>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <p>&copy; 2026 SmartCity Hub. SE 310 Final Project by Ahmed Istanbuly (XA0397).</p>
+    <p>University of Business and Technology</p>
+  </footer>
+
+</body>
+</html>

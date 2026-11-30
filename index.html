@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!--
+  SmartCity Hub - Home page (index.html)
+  SE 310 Final Project - Ahmed Istanbuly (XA0397)
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Viewport tag: makes the site scale correctly on mobile screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SmartCity Hub explains what smart cities are and how technology makes city life better.">
+  <title>SmartCity Hub | Home</title>
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <!-- One external stylesheet shared by every page -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header with logo and navigation bar (same on every page) ===== -->
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="SmartCity Hub logo" width="44" height="44">
+      <span class="brand-name">SmartCity <span>Hub</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="technologies.html">Technologies</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Main content ===== -->
+  <main>
+
+    <!-- Hero section: main image and welcome message -->
+    <section class="hero">
+      <img src="images/hero-city.jpg" alt="Illustration of a city skyline at dusk with lit windows, rooftop solar panels, wind turbines and glowing network lines connecting the buildings" width="1200" height="600">
+      <div class="hero-text">
+        <h1>Welcome to SmartCity Hub</h1>
+        <p class="text-large">Discover how <strong>technology</strong>, <em>data</em> and <strong>people</strong> work together to build cities that are cleaner, safer and easier to live in.</p>
+        <a class="button" href="about.html">Learn about smart cities</a>
+      </div>
+    </section>
+
+    <!-- Section: definition of a smart city -->
+    <section class="content-section">
+      <h2>What Is a Smart City?</h2>
+      <p>A <strong>smart city</strong> is an urban area that uses <em>digital technology</em> and <em>real-time data</em> to improve public services and the quality of life of its residents. Sensors, cameras, mobile apps and connected devices collect information about traffic, energy, water and air quality.</p>
+      <p>City managers then use this information to make <u>better and faster decisions</u>. For example, traffic lights can change their timing when roads get busy, and street lights can dim when nobody is around to <span class="text-teal">save energy</span>.</p>
+      <p class="text-small">In short: a smart city is not only about gadgets. It is about using technology to <span class="highlight">serve people</span>.</p>
+    </section>
+
+    <!-- Section: benefits (unordered list) -->
+    <section class="content-section">
+      <h2>Why Smart Cities Matter</h2>
+      <p>More than half of the world's population now lives in cities, and that share keeps growing. Smart solutions help cities handle this growth:</p>
+      <ul class="feature-list">
+        <li><strong>Less traffic:</strong> connected traffic signals and live route apps reduce congestion.</li>
+        <li><strong>Cleaner air:</strong> electric buses and air-quality sensors help cut pollution.</li>
+        <li><strong>Lower energy use:</strong> smart grids and LED street lights save power and money.</li>
+        <li><strong>Safer streets:</strong> faster emergency response thanks to shared, live data.</li>
+        <li><strong>Better services:</strong> residents can pay bills or report problems from their phones.</li>
+      </ul>
+    </section>
+
+    <!-- Section: video played with the HTML5 video tag -->
+    <section class="content-section">
+      <h2>Watch: A Day in a Smart City</h2>
+      <p>This short animation shows a smart city moving from day to night: buildings share data across a network, wind turbines produce clean power and traffic keeps flowing.</p>
+      <div class="media-box">
+        <video controls preload="metadata" poster="media/city-poster.jpg" width="640" height="360" playsinline>
+          <source src="media/smart-city-video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <p class="media-caption">Video: "Smart City - Day to Night" (10 seconds, MP4).</p>
+    </section>
+
+    <!-- Section: quick links to the other pages -->
+    <section class="content-section">
+      <h2>Explore the Site</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>About Smart Cities</h3>
+          <p>Read a short history, the steps a city follows to become smart, and examples from around the world.</p>
+          <a href="about.html">Go to About</a>
+        </article>
+        <article class="card">
+          <h3>Key Technologies</h3>
+          <p>See how smart transport, clean energy and connected homes work, and listen to our audio clip.</p>
+          <a href="technologies.html">Go to Technologies</a>
+        </article>
+        <article class="card">
+          <h3>Get in Touch</h3>
+          <p>Have a question or an idea for your city? Send us a message using our contact form.</p>
+          <a href="contact.html">Go to Contact</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer (same on every page) ===== -->
+  <footer class="site-footer">
+    <p>&copy; 2026 SmartCity Hub. SE 310 Final Project by Ahmed Istanbuly (XA0397).</p>
+    <p>University of Business and Technology</p>
+  </footer>
+
+</body>
+</html>
